@@ -1,0 +1,24 @@
+{
+  "id": "quick-palette",
+  "title": "Quick Palette",
+  "description": "Adds a Quick Palette button to the Drawing Tools. It opens a floating window of preset color swatches: left-click sets the line color, right-click sets the fill color, for new drawings and for the selected drawings. Colors can be edited, added, removed and reordered.",
+  "version": "1.0.0",
+  "authors": [{ "name": "Rohirm", "url": "https://github.com/Rohirm" }],
+  "url": "https://github.com/Rohirm/quick-palette",
+  "manifest": "https://github.com/Rohirm/quick-palette/releases/latest/download/module.json",
+  "download": "https://github.com/Rohirm/quick-palette/releases/download/v1.0.0/module.zip",
+  "readme": "https://github.com/Rohirm/quick-palette/blob/main/README.md",
+  "changelog": "https://github.com/Rohirm/quick-palette/blob/main/CHANGELOG.md",
+  "bugs": "https://github.com/Rohirm/quick-palette/issues",
+  "license": "https://github.com/Rohirm/quick-palette/blob/main/LICENSE",
+  "compatibility": {
+    "minimum": "12",
+    "verified": "14"
+  },
+  "esmodules": ["scripts/quick-palette.js"],
+  "styles": ["styles/quick-palette.css"],
+  "languages": [
+    { "lang": "en", "name": "English", "path": "lang/en.json" },
+    { "lang": "fi", "name": "Suomi", "path": "lang/fi.json" }
+  ]
+}
