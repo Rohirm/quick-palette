@@ -4,7 +4,7 @@ A [Foundry Virtual Tabletop](https://foundryvtt.com) module that adds a quick co
 
 Changing the drawing color in core Foundry means opening the configuration window, clicking the color box and dragging a point around a color wheel. Quick Palette replaces that with one click: a small floating window of preset color swatches.
 
-<!-- Add a screenshot or GIF here, e.g. ![Quick Palette](docs/screenshot.png) -->
+![Quick Palette window with color swatches](docs/screenshot.png)
 
 ## Features
 
